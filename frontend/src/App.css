@@ -1,0 +1,104 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("https://images.unsplash.com/photo-1659356874220-ae9eaa031a35?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  color: #333;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.form {
+  margin: 20px 0;
+}
+
+.form input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #f9a8d4;
+  border-radius: 6px;
+  outline: none;
+}
+
+.form input:focus {
+  border-color: #ec4899;
+}
+
+.form button {
+  padding: 10px 20px;
+  background: #ec4899;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #db2777;
+}
+
+/* LIST */
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 12px;
+  width: 180px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card p {
+  margin: 5px 0;
+  font-weight: 500;
+}
+
+/* BUTTONS */
+.card button {
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin: 5px; /* 👈 gap added */
+  transition: 0.3s;
+}
+
+/* EDIT button */
+.card button:first-child {
+  background: #f9a8d4;
+  color: black;
+}
+
+.card button:first-child:hover {
+  background: #ec4899;
+  color: white;
+}
+
+/* DELETE button */
+.card button:last-child {
+  background: #ef4444;
+  color: white;
+}
+
+.card button:last-child:hover {
+  background: #dc2626;
+}
